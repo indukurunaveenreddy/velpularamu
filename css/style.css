@@ -571,11 +571,48 @@ body.lang-te {
 
 .legacy-box h4 {
   color: var(--accent);
-  margin-bottom: 0.4rem;
+  margin-bottom: 0.75rem;
   font-size: 1.1rem;
   display: flex;
   align-items: center;
   gap: 0.4rem;
+}
+
+.legacy-content-row {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.legacy-box-photo {
+  width: 135px;
+  height: 135px;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: var(--radius-md);
+  border: 3px solid #ffffff;
+  box-shadow: var(--shadow-md);
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  image-rendering: high-quality;
+}
+
+.legacy-box-photo:hover {
+  transform: scale(1.04);
+  box-shadow: var(--shadow-lg);
+}
+
+@media (max-width: 600px) {
+  .legacy-content-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .legacy-box-photo {
+    width: 100%;
+    height: auto;
+    max-height: 260px;
+  }
 }
 
 .village-fact-list {
@@ -1094,6 +1131,7 @@ body.lang-te {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 20%;
   transition: transform 0.4s ease;
 }
 
@@ -1788,6 +1826,7 @@ body.lang-te {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 20%;
   transition: transform 0.4s ease;
 }
 

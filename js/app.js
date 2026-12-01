@@ -209,7 +209,7 @@ function renderGallery() {
   let photos = getAllGalleryPhotos();
 
   if (activeGalleryFilter !== 'all') {
-    photos = photos.filter(p => p.category === activeGalleryFilter);
+    photos = photos.filter(p => p.category === activeGalleryFilter || (p.tags && p.tags.includes(activeGalleryFilter)));
   }
 
   container.innerHTML = photos.map(p => {
@@ -221,7 +221,7 @@ function renderGallery() {
     return `
       <div class="gallery-item" onclick="${clickAction}">
         <div class="gallery-img-wrap">
-          <img src="${p.src}" alt="${isTe ? p.titleTe : p.titleEn}" loading="lazy" onerror="this.src='assets/images/leader-portrait.svg'">
+          <img src="${p.src}" alt="${isTe ? p.titleTe : p.titleEn}" loading="lazy" onerror="this.src='assets/images/ramu-solo-portrait-4k.jpg'">
           ${isVid ? '<div class="video-play-overlay">▶</div>' : ''}
           <span class="gallery-item-badge" style="${isVid ? 'background: #dc2626;' : ''}">
             ${isVid ? '🎥 VIDEO' : (p.year || 'Archive')}
@@ -267,10 +267,18 @@ function renderSocialMedia() {
   }
 
   if (instaReelsContainer && siteData.socialLinks && siteData.socialLinks.reels) {
-    instaReelsContainer.innerHTML = siteData.socialLinks.reels.map(r => `
+    const reelThumbs = [
+      'assets/images/ramu-solo-portrait-4k.jpg',
+      'assets/images/ramu-jagan-avinash-4k.jpg',
+      'assets/images/real-ramu-portrait-4k.jpg',
+      'assets/images/ramu-family-usha-rani-4k.jpg',
+      'assets/images/ramu-velpula-portrait-clean.jpg',
+      'assets/images/ramu-velpula-kadapa-junction.jpg'
+    ];
+    instaReelsContainer.innerHTML = siteData.socialLinks.reels.map((r, idx) => `
       <div class="reel-card">
         <div class="reel-preview-wrap">
-          <img src="assets/images/leader-portrait.jpg" alt="${isTe ? r.titleTe : r.titleEn}">
+          <img src="${reelThumbs[idx % reelThumbs.length]}" alt="${isTe ? r.titleTe : r.titleEn}">
           <div class="video-play-overlay">▶</div>
         </div>
         <div class="reel-content">

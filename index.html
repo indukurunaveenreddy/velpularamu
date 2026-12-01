@@ -117,11 +117,12 @@
 
       <div class="hero-visual">
         <div class="portrait-frame">
-          <img src="assets/images/real-ramu-portrait-4k.jpg"
-               srcset="assets/images/real-ramu-portrait.jpg 1x, assets/images/real-ramu-portrait-4k.jpg 2x"
+          <img src="assets/images/ramu-solo-portrait-4k.jpg"
+               srcset="assets/images/ramu-solo-portrait.jpg 1920w, assets/images/ramu-solo-portrait-4k.jpg 3840w"
+               sizes="(max-width: 768px) 90vw, 440px"
                alt="లింగాల రామలింగారెడ్డి (వేల్పుల రాము) - వేముల మండల పరిశీలకుడు 4K చిత్రం"
                class="portrait-img"
-               onerror="this.src='assets/images/leader-portrait.jpg'">
+               onerror="this.src='assets/images/real-ramu-portrait-4k.jpg'">
           <div class="hero-floating-badge">
             <span>🛡️</span>
             <span>వేముల మండల పరిశీలకుడు • వేల్పుల రాము</span>
@@ -157,9 +158,17 @@
           </p>
           <div class="legacy-box">
             <h4><span>📚</span> కుటుంబ నేపథ్యం &amp; గ్రంథాలయ సేవలు</h4>
-            <p id="familyLegacyText">
-              తల్లిదండ్రులు వేల్పుల గ్రామ సర్పంచులుగా గ్రామాభివృద్ధికి నిస్వార్థ సేవలందించిన ఘనమైన వారసత్వం వీరిది. వీరి సతీమణి శ్రీమతి లింగాల ఉషారాణి గారు వైఎస్సార్ కడప జిల్లా గ్రంథాలయ సంస్థ చైర్‌పర్సన్‌గా సేవలందించి, జిల్లా వ్యాప్తంగా విజ్ఞాన కేంద్రాల విస్తరణకు కృషి చేశారు.
-            </p>
+            <div class="legacy-content-row">
+              <img src="assets/images/ramu-family-usha-rani-4k.jpg"
+                   srcset="assets/images/ramu-family-usha-rani.jpg 1920w, assets/images/ramu-family-usha-rani-4k.jpg 3840w"
+                   sizes="(max-width: 768px) 100vw, 150px"
+                   alt="లింగాల రామలింగారెడ్డి (వేల్పుల రాము) &amp; శ్రీమతి లింగాల ఉషారాణి గారు"
+                   class="legacy-box-photo"
+                   onclick="openLightbox('ramu-family-usha-rani-4k')">
+              <p id="familyLegacyText">
+                తల్లిదండ్రులు వేల్పుల గ్రామ సర్పంచులుగా గ్రామాభివృద్ధికి నిస్వార్థ సేవలందించిన ఘనమైన వారసత్వం వీరిది. వీరి సతీమణి శ్రీమతి లింగాల ఉషారాణి గారు వైఎస్సార్ కడప జిల్లా గ్రంథాలయ సంస్థ చైర్‌పర్సన్‌గా సేవలందించి, జిల్లా వ్యాప్తంగా విజ్ఞాన కేంద్రాల విస్తరణకు కృషి చేశారు.
+              </p>
+            </div>
           </div>
         </div>
 
@@ -246,7 +255,11 @@
       <div class="leader-spotlight-card">
         <div class="leader-spotlight-inner">
           <div class="leader-spotlight-img-wrap">
-            <img src="assets/images/real-ramu-portrait-4k.jpg" alt="Velpula Ramu 4K Portrait" class="leader-spotlight-img">
+            <img src="assets/images/ramu-solo-portrait-4k.jpg"
+                 srcset="assets/images/ramu-solo-portrait.jpg 1920w, assets/images/ramu-solo-portrait-4k.jpg 3840w"
+                 sizes="(max-width: 868px) 90vw, 320px"
+                 alt="Velpula Ramu 4K Portrait"
+                 class="leader-spotlight-img">
             <div class="spotlight-verified-badge">✓ అసలైన చిత్రం (Verified 4K)</div>
           </div>
           <div class="leader-spotlight-content">
@@ -257,9 +270,9 @@
               వేల్పుల రాము గారి అధికారిక 4K చిత్రాలు, నాయకత్వ బ్యానర్లు, కడప ప్రజా వేదిక క్షణాలు మరియు అసలైన డాక్యుమెంటరీ వీడియోలతో కూడిన సమగ్ర దృశ్యమాలిక.
             </p>
             <div class="spotlight-actions">
-              <button class="btn btn-primary" onclick="filterGalleryBy('leader')">👤 రాము గారి ఫోటోలు మాత్రమే చూడండి</button>
+              <button class="btn btn-primary" onclick="filterGalleryBy('leader')">👤 రాము గారి ఫోటోలు మాత్రమే చూడండి (10)</button>
               <button class="btn btn-secondary" onclick="filterGalleryBy('videos')">📹 అసలైన వీడియోలు &amp; ప్రసంగాలు (8)</button>
-              <button class="btn btn-accent" onclick="filterGalleryBy('all')">🌟 మొత్తం గ్యాలరీ (22+)</button>
+              <button class="btn btn-accent" onclick="filterGalleryBy('all')">🌟 మొత్తం గ్యాలరీ (24)</button>
             </div>
           </div>
         </div>

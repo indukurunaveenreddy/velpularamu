@@ -319,9 +319,42 @@ const siteData = {
 
   gallery: [
     {
-      id: "ramu-portrait-4k",
-      titleEn: "Lingala Rama Linga Reddy (Velpula Ramu) - Official 4K Portrait",
+      id: "ramu-solo-4k",
+      titleEn: "Lingala Rama Linga Reddy (Velpula Ramu) - Official 4K Studio Portrait",
       titleTe: "లింగాల రామలింగారెడ్డి (వేల్పుల రాము) - అధికారిక 4K చిత్రం",
+      category: "leader",
+      tags: ["historic"],
+      year: "4K Ultra HD",
+      src: "assets/images/ramu-solo-portrait-4k.jpg",
+      descEn: "Authentic 4K Ultra-HD portrait of Lingala Rama Linga Reddy (Velpula Ramu), Vemula Mandal Observer & dedicated public leader.",
+      descTe: "వేముల మండల పరిశీలకుడు, ప్రజా నాయకుడు లింగాల రామలింగారెడ్డి (వేల్పుల రాము) గారి అసలైన 4K అల్ట్రా-హెచ్‌డీ చిత్రం."
+    },
+    {
+      id: "ramu-jagan-avinash-4k",
+      titleEn: "Velpula Ramu with YS Jagan Mohan Reddy & YS Avinash Reddy (4K)",
+      titleTe: "వైఎస్ జగన్ మోహన్ రెడ్డి & వైఎస్ అవినాష్ రెడ్డి గార్లతో వేల్పుల రాము (4K)",
+      category: "leader",
+      tags: ["historic"],
+      year: "Leadership 4K",
+      src: "assets/images/ramu-jagan-avinash-4k.jpg",
+      descEn: "Authentic 4K photograph capturing Lingala Rama Linga Reddy (Velpula Ramu) alongside former Chief Minister YS Jagan Mohan Reddy and MP YS Avinash Reddy.",
+      descTe: "వైఎస్ జగన్ మోహన్ రెడ్డి, కడప ఎంపీ వైఎస్ అవినాష్ రెడ్డి గార్లతో కలిసి వేల్పుల రాము (లింగాల రామలింగారెడ్డి) గారు పాల్గొన్న ప్రత్యేక 4K చిత్రం."
+    },
+    {
+      id: "ramu-family-usha-rani-4k",
+      titleEn: "Lingala Rama Linga Reddy & Smt. Lingala Usha Rani (4K Family Legacy)",
+      titleTe: "లింగాల రామలింగారెడ్డి & సతీమణి శ్రీమతి లింగాల ఉషారాణి గారు (4K)",
+      category: "leader",
+      tags: ["historic"],
+      year: "Family Legacy 4K",
+      src: "assets/images/ramu-family-usha-rani-4k.jpg",
+      descEn: "4K portrait of Velpula Ramu with his wife Smt. Lingala Usha Rani, who served with distinction as Chairperson of the YSR Kadapa District Library Corporation.",
+      descTe: "వైఎస్సార్ కడప జిల్లా గ్రంథాలయ సంస్థ చైర్‌పర్సన్‌గా సేవలందించిన సతీమణి శ్రీమతి లింగాల ఉషారాణి గారితో వేల్పుల రాము గారి 4K చిత్రం."
+    },
+    {
+      id: "ramu-portrait-4k",
+      titleEn: "Lingala Rama Linga Reddy (Velpula Ramu) - Rally Portrait (4K)",
+      titleTe: "ప్రజా వేదికపై లింగాల రామలింగారెడ్డి (వేల్పుల రాము) - 4K",
       category: "leader",
       year: "Official 4K",
       src: "assets/images/real-ramu-portrait-4k.jpg",
@@ -543,16 +576,6 @@ const siteData = {
       src: "assets/images/village-clinic.jpg",
       descEn: "Village healthcare clinic delivering round-the-clock primary first-aid, free chronic medicines, testing, and 104 emergency connectivity.",
       descTe: "గ్రామ ప్రజలకు ఇంటి ముంగిట్లోనే ఉచిత వైద్య పరీక్షలు, 60 రకాల అత్యవసర మందులు అందించే విలేజ్ హెల్త్ క్లినిక్."
-    },
-    {
-      id: "photo-historic",
-      titleEn: "Leader Portrait & Public Service Milestone",
-      titleTe: "ప్రజా సారథి లింగాల రామలింగారెడ్డి (వేల్పుల రాము)",
-      category: "historic",
-      year: "2001-2026",
-      src: "assets/images/leader-portrait.jpg",
-      descEn: "Dedicated grassroots leader from Velpula carrying forward a proud lineage of public governance across Vemula mandal.",
-      descTe: "వేల్పుల గ్రామ రాజకీయ వారసత్వాన్ని ముందుకు నడిపిస్తూ నిరంతరం ప్రజా సేవలో అంకితమైన నాయకుడు."
     }
   ],
 
