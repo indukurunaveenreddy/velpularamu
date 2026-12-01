@@ -14,36 +14,46 @@
 
 ```
 vepularamu/
-├── index.html                 # ప్రధాన వెబ్‌పేజీ (Bilingual Telugu / English)
+├── index.html                 # ప్రధాన వెబ్‌పేజీ (Bilingual Telugu / English, OpenGraph, 4K srcset)
+├── server.py                  # లోకల్ డెవలప్‌మెంట్ సర్వర్ (Ports 3000/3001/...)
+├── .nojekyll                  # GitHub Pages స్టాటిక్ హోస్టింగ్ కాన్ఫిగరేషన్
 ├── css/
-│   └── style.css              # ఆధునిక రెస్పాన్సివ్ స్టైల్స్ & డిజైన్
+│   └── style.css              # రెస్పాన్సివ్ స్టైల్స్, స్పాట్‌లైట్ కార్డ్ & లైట్‌బాక్స్ డిజైన్
 ├── js/
-│   ├── data.js                # 2001-నేటి వరకు సమగ్ర అభివృద్ధి డాటా & పోర్టల్స్
-│   └── app.js                 # లాంగ్వేజ్ స్విచర్, ఫిల్టర్లు, లైట్‌బాక్స్ & ఫోటో అప్‌లోడర్
+│   ├── data.js                # 2001-నేటి వరకు అభివృద్ధి డాటా, 22+ గ్యాలరీ & వీడియోలు
+│   └── app.js                 # లాంగ్వేజ్ స్విచర్, ఫిల్టర్లు, లైట్‌బాక్స్ (Prev/Next/Download)
 ├── assets/
-│   └── images/                # లీడర్ పోర్ట్రెయిట్, సచివాలయం, కాలువలు, పాఠశాల గ్రాఫిక్స్
-│       ├── leader-portrait.svg
-│       ├── velpula-sachivalayam.svg
-│       ├── nayani-cheruvu-pbc.svg
-│       ├── rbk-agriculture.svg
-│       ├── nadu-nedu-school.svg
-│       ├── cc-roads-lighting.svg
-│       ├── village-clinic.svg
-│       ├── historical-service-2004.svg
-│       ├── ap-emblem.svg
-│       └── pada-logo.svg
+│   └── images/                # 4K లీడర్ బ్యానర్, పోర్ట్రెయిట్, సచివాలయం, కాలువలు, సోషల్ థంబ్‌నెయిల్స్
+│       ├── official-leader-banner-4k.jpg
+│       ├── real-ramu-portrait-4k.jpg
+│       ├── ramu-velpula-portrait-clean.jpg
+│       ├── ramu-velpula-leadership-trio.jpg
+│       ├── ramu-velpula-kadapa-junction.jpg
+│       ├── ramu-velpula-welfare-emblem.jpg
+│       ├── ramu-velpula-official-designation.jpg
+│       ├── velpula-sachivalayam.jpg / .svg
+│       ├── nayani-cheruvu-pbc.jpg / .svg
+│       ├── rbk-agriculture.jpg / .svg
+│       ├── nadu-nedu-school.jpg / .svg
+│       ├── cc-roads-lighting.jpg / .svg
+│       ├── village-clinic.jpg / .svg
+│       ├── social/            # 8 YouTube వీడియో థంబ్‌నెయిల్స్
+│       └── ap-emblem.svg
 └── README.md                  # ఈ సమాచార పత్రం
 ```
 
 ---
 
-## 🚀 వెబ్‌సైట్‌ను ఎలా ఓపెన్ చేయాలి? (How to View)
+## 🌐 లైవ్ వెబ్‌సైట్ & లోకల్ సర్వర్ (Live & Local Viewing)
 
-1. మీ Mac లోని ఫైండర్‌లో **`Desktop/vepularamu/index.html`** పై డబుల్ క్లిక్ చేయండి.
-2. లేదా టెర్మినల్‌లో ఈ కమాండ్ రన్ చేయండి:
-   ```bash
-   open /Users/inaveenreddy/Desktop/vepularamu/index.html
-   ```
+- **లైవ్ వెబ్‌సైట్ (GitHub Pages):** https://indukurunaveenreddy.github.io/velpularamu/
+- **వేల్పుల రాము గ్యాలరీ:** https://indukurunaveenreddy.github.io/velpularamu/#gallery
+
+లోకల్‌గా రన్ చేయడానికి:
+```bash
+python3 server.py
+```
+తర్వాత బ్రౌజర్‌లో `http://localhost:3000` (లేదా పోర్ట్ బిజీగా ఉంటే `http://localhost:3001`) ఓపెన్ చేయండి.
 
 ---
 
